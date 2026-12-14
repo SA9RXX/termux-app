@@ -1,0 +1,8 @@
+pycryptodome
+requests
+urllib3
+protobuf
+protobuf-decoder
+pyjwt
+google-play-scraper
+yt-dlp
